@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bokachoda Tui 😎</title>
+  <style>
+    body {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      background: linear-gradient(135deg, #ff5f6d, #ffc371);
+      font-family: 'Comic Sans MS', sans-serif;
+      color: white;
+      text-align: center;
+      overflow: hidden;
+    }
+
+    h1 {
+      font-size: 3em;
+      animation: shake 0.5s infinite;
+    }
+
+    @keyframes shake {
+      0% { transform: translate(0px, 0px) rotate(0deg); }
+      25% { transform: translate(5px, -5px) rotate(-5deg); }
+      50% { transform: translate(-5px, 5px) rotate(5deg); }
+      75% { transform: translate(5px, -5px) rotate(-5deg); }
+      100% { transform: translate(0px, 0px) rotate(0deg); }
+    }
+
+    .button {
+      margin-top: 30px;
+      padding: 15px 30px;
+      background: #fff;
+      color: #ff5f6d;
+      border: none;
+      border-radius: 12px;
+      font-size: 1.2em;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    .button:hover {
+      transform: scale(1.2);
+      background: #ff5f6d;
+      color: #fff;
+    }
+  </style>
+</head>
+<body>
+  <div>
+    <h1>mayebaj Tui 😏</h1>
+    <button class="button" onclick="alert('Subho Durga Puja Bokachoda 😘❤️')">Click Me!</button>
+  </div>
+</body>
+</html>
